@@ -10,6 +10,22 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.71 — 2026-11-30
+
+**English**
+
+- **Data › Cloud**: sort your team's drive into folders. Select **New folder**, double-click a folder to open it, and use **Move** to put files and results in it. Sharing a folder shares everything in it. Search looks through the whole drive.
+- **Data › Cloud**: select **Open** to view a file in the program Windows uses for it. It opens as a read-only copy; to update the team's file, use **Upload a new version**. Programs and scripts can only be downloaded, never opened from Broma.
+- **Flows**: a **File** field of a flow's form can now be used in other steps. `{{input.key}}` is the file's path, and `.name`, `.ext`, `.size` and `.folder` give its name, extension, size and folder.
+- **Sidebar**: select a group's title to fold or unfold it. **Integrations** starts folded.
+
+**Tiếng Việt**
+
+- **Dữ liệu › Cloud**: sắp xếp Drive của team vào thư mục. Bấm **Thư mục mới**, nhấp đúp để mở một thư mục, và dùng **Di chuyển** để đưa tệp hay kết quả vào. Chia sẻ một thư mục là chia sẻ mọi thứ bên trong. Ô tìm kiếm tìm trong cả Drive.
+- **Dữ liệu › Cloud**: bấm **Mở** để xem tệp bằng chương trình Windows dùng cho loại tệp đó. Tệp mở dưới dạng bản chỉ đọc; muốn cập nhật tệp của team, dùng **Tải bản mới lên**. Chương trình và script chỉ tải xuống được, Broma không mở chúng.
+- **Flow**: ô **Tệp** trong form của flow giờ dùng được ở các bước khác. `{{input.key}}` là đường dẫn tệp, còn `.name`, `.ext`, `.size` và `.folder` cho tên, đuôi, dung lượng và thư mục của tệp.
+- **Thanh bên**: bấm vào tiêu đề nhóm để thu gọn hoặc mở ra. Nhóm **Tích hợp** được thu gọn sẵn.
+
 ### v1.0.0-beta.70 — 2026-11-28
 
 **English**
