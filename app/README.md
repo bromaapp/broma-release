@@ -10,6 +10,18 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.72 — 2026-12-01
+
+**English**
+
+- Choose **New profile** and set **Quantity** to create up to 20 profiles with the same settings, within your plan’s allowance. Enter a name such as `QA` to preview the numbered names before creating them. If creation stops partway through, retry to create the remaining profiles.
+- The update button stays in place as it changes from **Download update** to **Install now**.
+
+**Tiếng Việt**
+
+- Chọn **Profile mới** rồi nhập **Số lượng** để tạo tối đa 20 profile cùng cấu hình, trong hạn mức của gói. Nhập tên như `QA` để xem trước dãy tên được đánh số. Nếu quá trình tạo dừng giữa chừng, bạn có thể bấm thử lại để tạo các profile còn lại.
+- Nút cập nhật giữ nguyên vị trí khi chuyển từ **Tải bản cập nhật** sang **Cài đặt ngay**.
+
 ### v1.0.0-beta.71 — 2026-11-30
 
 **English**
