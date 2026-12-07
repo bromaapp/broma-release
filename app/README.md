@@ -15,6 +15,7 @@ available update, in English or Vietnamese.
 **English**
 
 - Follow the AI cursor in Broma and on the browser page the Agent is controlling. Turn it on or off in **Settings › Agent › Show AI actions**.
+- When the Agent switches back to the first tab, its next action stays on that tab.
 - When Claude Code or Codex delegates work, the chat shows how many subagents are running. Expand the list to see each one's name and status.
 - Open **Options** below the chat box to change the agent, model, effort or permissions. Attach, Send and Stop are still one click away.
 - On the **About** screen, the update controls stay in place while Broma checks for, downloads and prepares an update. Long release notes scroll inside the card.
@@ -22,6 +23,7 @@ available update, in English or Vietnamese.
 **Tiếng Việt**
 
 - Theo dõi con trỏ AI ngay trong Broma và trên trang trình duyệt mà Agent đang điều khiển. Bạn có thể bật hoặc tắt tại **Cài đặt › Agent › Hiển thị thao tác của AI**.
+- Khi Agent quay về tab đầu tiên, thao tác tiếp theo vẫn diễn ra trên đúng tab đó.
 - Khi Claude Code hoặc Codex giao việc cho subagent, khung chat hiển thị số subagent đang chạy. Mở danh sách để xem tên và trạng thái của từng subagent.
 - Mở **Tùy chọn** dưới ô chat để đổi agent, mô hình, mức suy luận hoặc quyền. Bạn vẫn có thể bấm trực tiếp các nút đính kèm, gửi và dừng.
 - Ở màn **Về Broma**, các nút cập nhật giữ nguyên vị trí khi kiểm tra phiên bản, tải bản mới và chuẩn bị cài đặt. Bạn có thể cuộn để đọc ghi chú dài ngay trong thẻ cập nhật.
