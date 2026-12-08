@@ -10,6 +10,22 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.74 — 2026-12-08
+
+**English**
+
+- The chat box shows the current model, reasoning effort and permissions even when Options is closed. Open Options to see the account or change these settings.
+- Ask the Agent to find flows, claim a free flow or open a paid order for you to pay in Broma. It can also install and update flows you own and review flows you’ve downloaded.
+- Sellers can use chat to manage listings, set prices, submit new flow versions for review, check sales and request payouts.
+- The Agent always asks for your approval before placing a paid order, requesting or cancelling a payout, or changing the payout bank account. This also applies in Full access mode.
+
+**Tiếng Việt**
+
+- Ô chat hiển thị mô hình, mức suy luận và quyền hiện tại ngay cả khi thu gọn. Mở **Tùy chọn** để xem tài khoản hoặc đổi thiết lập.
+- Bạn có thể nhờ Agent tìm flow, nhận flow miễn phí hoặc mở đơn để tự thanh toán trong Broma. Agent cũng có thể cài đặt và cập nhật flow bạn sở hữu, hoặc viết đánh giá cho flow bạn đã tải.
+- Người bán có thể quản lý tin đăng, đặt giá, gửi phiên bản flow mới để duyệt, xem doanh số và yêu cầu rút tiền ngay trong chat.
+- Agent luôn hỏi bạn trước khi đặt mua flow trả phí, tạo hoặc hủy yêu cầu rút tiền, hay đổi tài khoản ngân hàng nhận tiền. Quy tắc này áp dụng cả ở chế độ toàn quyền.
+
 ### v1.0.0-beta.73 — 2026-12-07
 
 **English**
