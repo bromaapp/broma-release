@@ -10,6 +10,18 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.76 — 2026-12-10
+
+**English**
+
+- **Share**: tick several people and give them one level at once, or remove their access together. **Whole team** is the first row of the list and also covers people who join the team later. Each person shows the level they have, including one that comes from the whole team.
+- **Sidebar**: **Data** now sits under **Automate**, and **Team & plan** moves to the bottom, next to your account. Some screens have new names: **Data library** is now **Data**, **API keys** is now **API Key**, **Integrations** is now **Integration** and **Docs** is now **Documentation**.
+
+**Tiếng Việt**
+
+- **Chia sẻ**: tick nhiều người rồi đặt một mức cho tất cả cùng lúc, hoặc gỡ quyền của họ cùng lúc. **Cả team** là dòng đầu danh sách và áp dụng cho cả người vào team sau. Mỗi người hiện mức họ đang có, kể cả mức nhận từ cả team.
+- **Thanh bên**: **Dữ liệu** nằm trong nhóm **Tự động hóa**, còn **Team & gói** chuyển xuống cuối, cạnh tài khoản của bạn. Một số màn được đổi tên: **Kho dữ liệu** giờ là **Dữ liệu**, **API key** giờ là **API Key**.
+
 ### v1.0.0-beta.75 — 2026-12-10
 
 **English**
