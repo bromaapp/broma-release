@@ -10,6 +10,20 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.75 — 2026-12-10
+
+**English**
+
+- Watch the Agent build a flow one node at a time. The canvas follows the node being edited as the Agent checks each step and makes corrections.
+- Open **Data library** in the sidebar to find local files, flow results and files shared with you. Each entry shows whether it is on this device, in the cloud or in both places.
+- Add files or keep flow results on this device, then choose which ones to upload. You can grant others access after uploading, download a shared file for offline use or remove its local copy while keeping the cloud file.
+
+**Tiếng Việt**
+
+- Bạn có thể theo dõi Agent dựng flow từng node. Khung vẽ di chuyển đến node đang chỉnh để bạn thấy Agent kiểm tra và sửa từng bước.
+- Mở **Kho dữ liệu** ở thanh bên để xem tệp trên máy, kết quả flow và tệp được chia sẻ với bạn. Mỗi mục cho biết dữ liệu chỉ có trên máy, chỉ có trên cloud hay ở cả hai nơi.
+- Thêm tệp hoặc lưu kết quả flow trên máy rồi chọn mục muốn đưa lên cloud. Bạn có thể cấp quyền chia sẻ sau khi tải lên, tải tệp được chia sẻ về dùng ngoại tuyến hoặc gỡ bản trên máy mà vẫn giữ bản trên cloud.
+
 ### v1.0.0-beta.74 — 2026-12-08
 
 **English**
