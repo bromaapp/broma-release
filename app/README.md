@@ -10,6 +10,16 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.77 — 2026-12-10
+
+**English**
+
+- **SDK**: the install commands on the **SDK** screen now use Broma SDK 0.1.1. When a script has no key or can't reach Broma, its message points to **Integration › API Key**.
+
+**Tiếng Việt**
+
+- **SDK**: lệnh cài ở màn **SDK** giờ dùng Broma SDK 0.1.1. Khi script thiếu key hoặc không kết nối được Broma, thông báo lỗi chỉ tới **Tích hợp › API Key**.
+
 ### v1.0.0-beta.76 — 2026-12-10
 
 **English**
