@@ -10,6 +10,16 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.78 — 2026-12-11
+
+**English**
+
+- **Sidebar**: every group starts open, and a group you open stays open the next time you sign in. Before, **Integration** could fold itself again after signing in.
+
+**Tiếng Việt**
+
+- **Thanh bên**: mọi nhóm đều mở sẵn, và nhóm bạn đã mở vẫn mở ở lần đăng nhập sau. Trước đây nhóm **Tích hợp** có thể tự thu lại sau khi đăng nhập.
+
 ### v1.0.0-beta.77 — 2026-12-10
 
 **English**
