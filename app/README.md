@@ -10,6 +10,28 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.79 — 2026-12-11
+
+**English**
+
+- **Agent**: the chat is easier to follow. Your messages sit in a box, and each step the Agent takes is a line with a dot in the colour of how it went: done, failed or waiting for you. Click a step to see what it was given and what came back.
+- **Agent**: when the Agent needs your OK, the request appears right above the message box. Press **1** to allow or **2** to deny.
+- **Agent**: under the message box, one button shows the agent's model and effort, and the mode has a button of its own that opens its list in one click. These lists open upward, over the chat.
+- **Agent**: Claude Code shows the model it runs by name, for example **Opus 5.5**, and that model is ticked in the list.
+- **Claude Code and Codex** are updated each time Broma opens, and a notice tells you when one was. Their versions are listed in the Agent panel's agent list, even when you have no agent.
+- **Integration**: the **Documentation** screen is gone. The tools a script can call are now the **Tools** tab of the **SDK** screen, and **Guide on the web** on the MCP, SDK and API Key screens opens the full guide.
+- Fixed copy buttons floating under every message, and bullet points missing from lists in the Agent's answers.
+
+**Tiếng Việt**
+
+- **Agent**: khung chat dễ theo dõi hơn. Tin nhắn của bạn nằm trong khung riêng, còn mỗi bước Agent làm là một dòng có chấm màu theo kết quả: xong, lỗi hoặc đang chờ bạn. Bấm vào một bước để xem Agent đã gửi gì và nhận lại gì.
+- **Agent**: khi Agent cần bạn cho phép, yêu cầu hiện ngay trên ô nhập. Nhấn **1** để cho phép, **2** để từ chối.
+- **Agent**: dưới ô nhập, một nút cho biết model và mức effort của agent, còn chế độ có nút riêng, bấm một lần là mở danh sách. Các danh sách này mở lên trên, đè lên khung chat.
+- **Agent**: Claude Code hiện đúng tên model đang chạy, ví dụ **Opus 5.5**, và model đó được tích sẵn trong danh sách.
+- **Claude Code và Codex** được cập nhật mỗi lần mở Broma, có thông báo khi một trong hai vừa được cập nhật. Phiên bản của chúng hiện trong danh sách agent của panel Agent, kể cả khi bạn chưa có agent nào.
+- **Tích hợp**: bỏ màn **Tài liệu**. Danh sách công cụ mà script gọi được giờ là tab **Công cụ** của màn **SDK**, còn nút **Hướng dẫn trên web** ở các màn MCP, SDK và API Key mở hướng dẫn đầy đủ.
+- Sửa nút sao chép lơ lửng dưới mỗi tin nhắn, và danh sách trong câu trả lời của Agent bị mất dấu đầu dòng.
+
 ### v1.0.0-beta.78 — 2026-12-11
 
 **English**
