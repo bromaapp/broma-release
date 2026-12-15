@@ -10,6 +10,22 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.80 — 2026-12-15
+
+**English**
+
+- **Profiles**: **Bulk create**, next to **New profile**, makes many profiles at once in a panel of its own. Give a base name, the first number and how many, and the panel shows the names it will use, for example Shop-01 to Shop-20. Write the first number as 001 to get three digits. **New profile** now makes one profile, under the name you type.
+- **Profiles**: profiles made in bulk each get their own fingerprint, so no two of them look the same to a website.
+- **Agent**: the version of Claude Code and Codex now shows under the list where you pick one in **Add agent**, with an **Update** button when a newer version is out, or a check mark when it is up to date. The list also shows each one's version, or that it is not installed yet. The same applies when adding an AI under **Settings › AI for flows**.
+- Fixed the profile list sometimes failing to load on a slow hard disk while Broma was starting.
+
+**Tiếng Việt**
+
+- **Profile**: nút **Tạo nhiều profile** cạnh **Profile mới** tạo nhiều profile một lúc trong một khung riêng. Nhập tên gốc, số bắt đầu và số lượng, khung sẽ hiện trước các tên sẽ dùng, ví dụ Shop-01 đến Shop-20. Viết số bắt đầu là 001 để có ba chữ số. **Profile mới** giờ chỉ tạo một profile, đúng tên bạn nhập.
+- **Profile**: mỗi profile tạo hàng loạt có vân tay riêng, nên website không thấy hai profile nào giống nhau.
+- **Agent**: phiên bản Claude Code và Codex giờ hiện ngay dưới ô chọn trong **Thêm agent**, có nút **Cập nhật** khi có bản mới, hoặc dấu tích khi đã mới nhất. Danh sách chọn cũng ghi phiên bản của từng cái, hoặc cho biết chưa cài. Khi thêm AI ở **Cài đặt › AI cho flow** cũng vậy.
+- Sửa lỗi danh sách profile đôi khi không tải được trên ổ cứng chậm lúc Broma đang khởi động.
+
 ### v1.0.0-beta.79 — 2026-12-11
 
 **English**
