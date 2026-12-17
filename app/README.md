@@ -10,6 +10,18 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.81 — 2026-12-17
+
+**English**
+
+- **Store**: flows for sale now show as product cards, the way an online shop lays out its goods. Each card shows the flow's cover, its seller and category, its rating and how many people bought it, its price, and a button to buy, get, install or run it. Click a card for its details. **⋯** or a right-click has the rest: details, open in your browser, copy the link.
+- **Store**: free flows say **Get** rather than **Buy**, even before you sign in.
+
+**Tiếng Việt**
+
+- **Cửa hàng**: flow đang bán giờ hiện thành các thẻ sản phẩm, như trang bán hàng online. Mỗi thẻ có ảnh bìa, người bán và danh mục, số sao và số lượt mua, giá, cùng một nút để mua, nhận, cài hoặc chạy flow. Bấm vào thẻ để xem chi tiết. Nút **⋯** hoặc chuột phải có các thao tác còn lại: xem chi tiết, mở trên trình duyệt, sao chép link.
+- **Cửa hàng**: flow miễn phí ghi **Nhận** thay vì **Mua**, kể cả khi chưa đăng nhập.
+
 ### v1.0.0-beta.80 — 2026-12-15
 
 **English**
