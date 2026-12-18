@@ -10,6 +10,16 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.82 — 2026-12-18
+
+**English**
+
+- **Store**: the **Library** tab now shows the flows you own as cards too. Each card shows the flow's cover, whether it is installed and under what name, the day you bought it, its version, and a button to install, update or run it. A flow with an update waiting, or one that was revoked, says so on its card.
+
+**Tiếng Việt**
+
+- **Cửa hàng**: tab **Thư viện** giờ cũng hiện các flow bạn sở hữu thành thẻ. Mỗi thẻ có ảnh bìa, đã cài chưa và cài dưới tên gì, ngày mua, phiên bản, cùng một nút để cài, cập nhật hoặc chạy flow. Flow có bản mới, hoặc đã bị thu hồi, được ghi rõ ngay trên thẻ.
+
 ### v1.0.0-beta.81 — 2026-12-17
 
 **English**

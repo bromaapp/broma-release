@@ -18,6 +18,16 @@ are headed the same way.
 What each engine build changes, newest first. Broma shows these notes when
 it offers to upgrade a profile's engine, in English or Vietnamese.
 
+### v151.0.7922.175-6 — 2026-12-18
+
+**English**
+
+- The first time a synced profile opens on another computer, its extensions now run their startup routines as they should, instead of sometimes skipping them until the next launch.
+
+**Tiếng Việt**
+
+- Lần đầu mở một profile đã đồng bộ trên máy khác, tiện ích giờ chạy các bước khởi động như bình thường, không còn có lúc bỏ qua cho tới lần mở sau.
+
 ### v151.0.7922.175-5 — 2026-10-31
 
 **English**
