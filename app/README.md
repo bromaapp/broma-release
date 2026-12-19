@@ -10,6 +10,20 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.83 — 2026-12-19
+
+**English**
+
+- **Profiles**: profiles pass websites' bot checks more like a regular Chrome. Pages that made a profile solve a captcha while Chrome on the same computer went straight through now let the profile through as well. Close and reopen any profile that is already open.
+- **Sign in**: the sign-in form says exactly what is wrong. An empty field asks you to fill it in, a password shorter than 8 or longer than 72 characters is called out as such, and the form no longer lists password rules before you type.
+- **Sign in**: a wrong email or password reminds you that an account made with Google signs in with **Continue with Google**. After too many failed attempts, the form says how many minutes to wait.
+
+**Tiếng Việt**
+
+- **Profile**: profile qua các bước kiểm tra chống bot của website giống Chrome thường hơn. Những trang từng bắt profile giải captcha trong khi Chrome trên cùng máy vào thẳng, nay cũng cho profile qua. Profile nào đang mở thì đóng rồi mở lại.
+- **Đăng nhập**: form đăng nhập nói đúng chỗ sai. Ô để trống thì nhắc bạn nhập, mật khẩu ngắn hơn 8 hoặc dài hơn 72 ký tự thì báo đúng như vậy, và form không còn liệt kê quy tắc mật khẩu trước khi bạn gõ.
+- **Đăng nhập**: sai email hoặc mật khẩu thì form nhắc rằng tài khoản tạo bằng Google đăng nhập bằng nút **Tiếp tục với Google**. Sai quá nhiều lần thì form báo cần chờ bao nhiêu phút.
+
 ### v1.0.0-beta.82 — 2026-12-18
 
 **English**
