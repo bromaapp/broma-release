@@ -10,6 +10,18 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.84 — 2026-12-21
+
+**English**
+
+- **Look**: buttons, fields and dropdowns are larger and easier to hit, and all the same height, so a toolbar or a form row lines up. Table rows, tabs, the sidebar and dialogs have more room, and labels, badges and column headers are easier to read.
+- **Look**: new typefaces. Text is set in Be Vietnam Pro, drawn for Vietnamese so its accents stay clear at small sizes; IDs, addresses and code are set in JetBrains Mono. Both come with the app, so they look the same offline.
+
+**Tiếng Việt**
+
+- **Giao diện**: nút, ô nhập và ô chọn to hơn, dễ bấm hơn, và cao bằng nhau nên thanh công cụ hay một hàng trong form thẳng hàng. Hàng trong bảng, tab, thanh bên và hộp thoại thoáng hơn; nhãn, huy hiệu và tiêu đề cột dễ đọc hơn.
+- **Giao diện**: font chữ mới. Chữ dùng Be Vietnam Pro, được vẽ cho tiếng Việt nên dấu vẫn rõ ở cỡ nhỏ; ID, địa chỉ và code dùng JetBrains Mono. Cả hai đi kèm app nên hiển thị như nhau kể cả khi không có mạng.
+
 ### v1.0.0-beta.83 — 2026-12-19
 
 **English**
