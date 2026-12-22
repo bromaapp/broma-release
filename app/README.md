@@ -10,6 +10,20 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.85 — 2026-12-22
+
+**English**
+
+- **Extensions**: adding an extension shows how far it has got. Each one reads Downloading, Unpacking, Checking or Uploading with a percent and a thin progress bar, extensions waiting their turn say Waiting, and the footer adds up the whole batch. This works when adding to one profile, to a selection of profiles, and on the Extensions screen.
+- **Payments**: paying by bank transfer shows the VietQR code to scan again.
+- **Screens**: the small spinner next to a screen's title no longer blinks after you press Refresh. The Refresh button is now the one place that shows a screen is loading, and the Flow screen has a Refresh button of its own.
+
+**Tiếng Việt**
+
+- **Tiện ích**: khi thêm tiện ích, bạn thấy nó đã tới đâu. Mỗi tiện ích hiện Đang tải, Đang giải nén, Đang kiểm tra hoặc Đang tải lên kèm phần trăm và một thanh tiến trình mảnh; tiện ích chưa tới lượt hiện Đang chờ, và chân hộp thoại cộng tiến trình của cả lượt. Áp dụng khi thêm vào một profile, vào nhiều profile đang chọn, và ở màn Tiện ích mở rộng.
+- **Thanh toán**: thanh toán bằng chuyển khoản ngân hàng lại hiện mã VietQR để quét.
+- **Màn hình**: biểu tượng xoay nhỏ cạnh tên màn không còn nháy lên sau khi bấm Tải lại. Giờ chỉ nút Tải lại báo màn đang tải, và màn Flow có nút Tải lại riêng.
+
 ### v1.0.0-beta.84 — 2026-12-21
 
 **English**
