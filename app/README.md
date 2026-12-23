@@ -10,6 +10,22 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.87 — 2026-12-23
+
+**English**
+
+- **Profiles**: the **Block launch when the proxy fails** switch sits under the proxy choice and stays there whether you pick None, Saved or Manual. It belongs to the profile, so removing the proxy keeps it as you set it, for the next proxy you add.
+- **Profiles**: switching proxy modes no longer leaves an empty gap in the middle of the form, and the mode buttons stay under the pointer.
+- **Updates**: the button on the update bar stays on one line, so the bar no longer grows taller or jumps while an update downloads and installs.
+- **Look**: on screens with tabs (Proxy, Data, Extensions, Store, Team, Sell, Referral), the tabs and the buttons beside them stay put when you switch tabs. Side panels have a roomier header, and the release notes on About are justified.
+
+**Tiếng Việt**
+
+- **Profile**: công tắc **Khóa khởi động khi proxy lỗi** nằm dưới phần chọn proxy và luôn ở đó dù bạn chọn Không dùng, Đã lưu hay Nhập tay. Đây là cài đặt của profile, nên gỡ proxy thì công tắc vẫn giữ như bạn đã đặt, áp dụng cho proxy gắn sau đó.
+- **Profile**: đổi chế độ proxy không còn để lại khoảng trống giữa form, và các nút chế độ vẫn nằm yên dưới con trỏ.
+- **Cập nhật**: nút trên thanh báo bản cập nhật luôn nằm trên một dòng, nên thanh không còn cao lên hay nhảy khi đang tải và cài bản mới.
+- **Giao diện**: ở các màn có tab (Proxy, Dữ liệu, Tiện ích mở rộng, Cửa hàng, Team, Người bán, Mời bạn bè), tab và các nút bên cạnh đứng yên khi đổi tab. Panel bên phải có header thoáng hơn, và ghi chú phát hành ở màn Về Broma được căn đều hai bên.
+
 ### v1.0.0-beta.86 — 2026-12-23
 
 **English**
