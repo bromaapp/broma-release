@@ -18,6 +18,18 @@ are headed the same way.
 What each engine build changes, newest first. Broma shows these notes when
 it offers to upgrade a profile's engine, in English or Vietnamese.
 
+### v152.0.7977.85-1 — 2026-12-23
+
+**English**
+
+- Now based on Chromium 152 (152.0.7977.85), with the security and stability fixes Chromium has shipped since version 151.
+- Fingerprint protection, extensions and profile sync work the same as before.
+
+**Tiếng Việt**
+
+- Nâng lên Chromium 152 (152.0.7977.85), kèm các bản sửa lỗi bảo mật và độ ổn định mà Chromium đã phát hành từ bản 151.
+- Chống fingerprint, tiện ích và đồng bộ profile vẫn hoạt động như trước.
+
 ### v151.0.7922.175-6 — 2026-12-18
 
 **English**
