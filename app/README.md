@@ -10,6 +10,20 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.86 — 2026-12-23
+
+**English**
+
+- **Plans**: the Free plan keeps as many profiles as you like on your computer. The 10-profile limit is gone, and paid plans add cloud sync, backups, the API and teams.
+- **Plan**: the sidebar shows your plan just above your account. On Free it offers an upgrade to cloud sync, backups and the API. On a paid plan it shows when the plan ends and how many synced profiles you use, with an **Upgrade** button while a bigger plan is available. In the last 7 days it counts down and offers **Renew**. Click it to open the Plan screen. When the window is short, it shrinks to one line.
+- **About**: the About screen is laid out in two columns. On the left are the version and channel, links to the website and blog, the support address, and the terms, refund and privacy policies. On the right are the software update and the release notes as a timeline, with the installed and the latest version marked and a link to the full release history.
+
+**Tiếng Việt**
+
+- **Gói**: gói Free giữ được bao nhiêu profile trên máy tuỳ bạn. Giới hạn 10 profile đã bỏ; gói trả phí thêm đồng bộ cloud, backup, API và team.
+- **Gói**: thanh bên hiện gói của bạn ngay trên tài khoản. Ở gói Free, nó mời nâng cấp để có đồng bộ cloud, backup và API. Ở gói trả phí, nó hiện ngày hết hạn và số profile đồng bộ đang dùng, kèm nút **Nâng cấp** khi còn gói lớn hơn. Trong 7 ngày cuối, nó đếm ngược và mời **Gia hạn**. Bấm vào để mở màn Gói. Khi cửa sổ thấp, nó thu lại thành một dòng.
+- **Về Broma**: màn Về Broma chia hai cột. Bên trái là phiên bản và kênh, liên kết tới trang web và blog, địa chỉ hỗ trợ, cùng điều khoản sử dụng, chính sách hoàn tiền và chính sách quyền riêng tư. Bên phải là phần cập nhật phần mềm và ghi chú phát hành dạng dòng thời gian, đánh dấu bản đang dùng và bản mới nhất, kèm liên kết tới toàn bộ lịch sử phát hành.
+
 ### v1.0.0-beta.85 — 2026-12-22
 
 **English**
