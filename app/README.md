@@ -10,6 +10,20 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.88 — 2026-12-24
+
+**English**
+
+- **Profiles**: bulk create gives each profile its own proxy. Pick several saved proxies or paste a list, and they are dealt out in turn to the profiles about to be made. The list shows who gets which, warns when a proxy is shared, and lets you change any one of them. **Check proxies** tests them all before you create anything.
+- **Profiles**: bulk create needs no fingerprint setup. Every profile gets a random fingerprint of its own. If one needs its own language, timezone, resolution or user agent, click its **Fingerprint** column, or apply the same settings to all of them.
+- **Groups**: **New group** is now the last line of the group list, both when you move profiles to a group and in the profile form. The group you create comes back already picked.
+
+**Tiếng Việt**
+
+- **Profile**: tạo nhiều profile giờ gán cho mỗi profile một proxy riêng. Chọn nhiều proxy đã lưu hoặc dán cả danh sách, app chia lần lượt cho các profile sắp tạo. Danh sách cho thấy profile nào dùng proxy nào, báo khi có proxy dùng chung, và đổi được từng cái. Nút **Kiểm tra proxy** thử hết trước khi bạn tạo.
+- **Profile**: tạo nhiều profile không cần cài đặt vân tay nữa. Mỗi profile tự có một vân tay ngẫu nhiên. Profile nào cần ngôn ngữ, múi giờ, độ phân giải hay user agent riêng thì bấm vào cột **Vân tay**, hoặc áp dụng một cài đặt cho tất cả.
+- **Nhóm**: **Tạo nhóm mới** giờ là dòng cuối trong danh sách nhóm, cả khi chuyển profile vào nhóm lẫn trong form profile. Nhóm vừa tạo được chọn sẵn.
+
 ### v1.0.0-beta.87 — 2026-12-23
 
 **English**
