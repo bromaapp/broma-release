@@ -10,6 +10,18 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.89 — 2026-12-27
+
+**English**
+
+- **Sign-in**: the sign-in screen has a new look. The Broma logo, drawn in moving pixels, sits on the left and the form on the right. **Sign up** is right under the title, **Forgot password?** is next to the password field, and a failed sign-in is easier to notice.
+- **Profiles**: a profile with a proxy and an empty **Timezone** now runs in the timezone of the proxy's location instead of your computer's, so the clock a website sees matches the address it sees. Change the proxy and the timezone follows. A timezone you typed yourself is kept. For a SOCKS4 proxy, whose location cannot be checked, the profile still uses your computer's timezone.
+
+**Tiếng Việt**
+
+- **Đăng nhập**: màn đăng nhập có giao diện mới. Logo Broma vẽ bằng pixel chuyển động nằm bên trái, form nằm bên phải. **Đăng ký** ở ngay dưới tiêu đề, **Quên mật khẩu?** ở cạnh ô mật khẩu, và lỗi đăng nhập dễ thấy hơn.
+- **Profile**: profile có proxy mà để trống **Múi giờ** giờ chạy theo múi giờ ở vị trí của proxy thay vì theo máy của bạn, nên giờ mà trang web thấy khớp với địa chỉ nó thấy. Đổi proxy thì múi giờ đổi theo. Múi giờ bạn tự nhập vẫn được giữ. Với proxy SOCKS4, loại không kiểm tra được vị trí, profile vẫn dùng múi giờ của máy.
+
 ### v1.0.0-beta.88 — 2026-12-24
 
 **English**
