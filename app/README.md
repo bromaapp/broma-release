@@ -10,6 +10,18 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.90 — 2026-12-28
+
+**English**
+
+- **Ads**: the sidebar can now show our other services, in a strip marked **Ad** just above your plan. On a paid plan you can turn them off: click **×** on the strip, or use **Show ads** in Settings › App. Notices about Broma can appear in the same place, and still show when ads are off.
+- **Plan**: each plan has its own color in the sidebar, so you can tell at a glance which one you are on.
+
+**Tiếng Việt**
+
+- **Quảng cáo**: thanh bên giờ có thể giới thiệu các dịch vụ khác của chúng tôi, trong một dải có nhãn **Quảng cáo** ngay trên phần gói. Gói trả phí tắt được: bấm **×** trên dải đó, hoặc dùng công tắc **Hiện quảng cáo** ở Cài đặt › Ứng dụng. Thông báo về Broma có thể hiện ở cùng chỗ, và vẫn hiện khi đã tắt quảng cáo.
+- **Gói**: mỗi gói có màu riêng ở thanh bên, nhìn qua là biết bạn đang dùng gói nào.
+
 ### v1.0.0-beta.89 — 2026-12-27
 
 **English**
