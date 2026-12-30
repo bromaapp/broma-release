@@ -10,6 +10,24 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.92 — 2026-12-30
+
+**English**
+
+- **Proxy**: on a profile with a proxy, WebRTC no longer connects around the proxy, so a website cannot read your real IP address that way. There is nothing to turn on. Voice and video calls in such a profile may not connect if the proxy does not carry UDP.
+- **Flow**: the **OCR** step is gone, which makes the installer about half the size. To read text in an image, use **Screenshot** and then **AI Vision**, which also reads accented Vietnamese. A flow that still has an OCR step stops there with an error: delete the step or replace it.
+- **Flow**: **Run from here** now opens the browser when the step needs one, instead of saying that none is open.
+- **Flow**: **Condition** takes the **true** branch for any value JavaScript counts as true, such as a found element or a text that is not empty.
+- **Flow**: **Evaluate** now reports an error when its expression fails while waiting, instead of going on with an empty value. An expression that ends in a semicolon gives its value.
+
+**Tiếng Việt**
+
+- **Proxy**: với profile có proxy, WebRTC không còn kết nối vòng qua proxy, nên trang web không đọc được IP thật của bạn bằng cách đó. Bạn không phải bật gì. Gọi thoại và gọi video trong profile này có thể không kết nối được nếu proxy không hỗ trợ UDP.
+- **Flow**: bỏ bước **OCR**, nhờ vậy bộ cài nhẹ đi khoảng một nửa. Để đọc chữ trong ảnh, dùng **Chụp màn hình** rồi **AI Vision**, bước này đọc được cả tiếng Việt có dấu. Flow còn bước OCR sẽ dừng ở đó và báo lỗi: hãy xóa hoặc thay bước đó.
+- **Flow**: **Chạy từ đây** giờ tự mở trình duyệt khi bước cần tới, thay vì báo chưa có trình duyệt nào mở.
+- **Flow**: **Điều kiện** đi nhánh **đúng** với mọi giá trị mà JavaScript coi là đúng, ví dụ phần tử tìm thấy hoặc chữ không rỗng.
+- **Flow**: **Đánh giá JS** giờ báo lỗi khi biểu thức hỏng trong lúc chờ, thay vì đi tiếp với giá trị rỗng. Biểu thức có dấu chấm phẩy ở cuối vẫn trả về giá trị.
+
 ### v1.0.0-beta.91 — 2026-12-30
 
 **English**
