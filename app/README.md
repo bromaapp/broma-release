@@ -10,6 +10,18 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.91 — 2026-12-30
+
+**English**
+
+- **Ads**: the strip above your plan takes less room. A small **Ad** tag in the corner replaces the line of text, and on a short window the picture fills the whole strip instead of shrinking beside its title. The **×** is gone: on a paid plan, turn ads off with **Show ads** in Settings › App.
+- **Payment**: crypto payments now go through NOWPayments. The payment page opens in your browser, where you can pay with USDT, BTC and other coins.
+
+**Tiếng Việt**
+
+- **Quảng cáo**: dải quảng cáo trên phần gói gọn hơn. Tag **QC** nhỏ ở góc thay cho dòng chữ, và khi cửa sổ thấp thì ảnh phủ kín dải thay vì thu nhỏ cạnh tiêu đề. Nút **×** đã bỏ: gói trả phí tắt quảng cáo bằng công tắc **Hiện quảng cáo** ở Cài đặt › Ứng dụng.
+- **Thanh toán**: thanh toán bằng tiền điện tử giờ đi qua NOWPayments. Trang thanh toán mở trong trình duyệt, trả được bằng USDT, BTC và các coin khác.
+
 ### v1.0.0-beta.90 — 2026-12-28
 
 **English**
