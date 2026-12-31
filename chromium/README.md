@@ -18,6 +18,18 @@ are headed the same way.
 What each engine build changes, newest first. Broma shows these notes when
 it offers to upgrade a profile's engine, in English or Vietnamese.
 
+### v152.0.7977.85-2 — 2026-12-31
+
+**English**
+
+- Ready for the next version of Broma, where each new profile gets its own memory, CPU thread count and canvas. That canvas no longer looks altered to fingerprint checkers.
+- The profiles you already have keep the fingerprint they have now.
+
+**Tiếng Việt**
+
+- Sẵn sàng cho phiên bản Broma kế tiếp: mỗi profile mới sẽ có RAM, số luồng CPU và canvas riêng. Canvas này không còn bị các trang kiểm tra fingerprint xem là đã bị sửa.
+- Các profile bạn đang có giữ nguyên fingerprint như hiện tại.
+
 ### v152.0.7977.85-1 — 2026-12-23
 
 **English**
