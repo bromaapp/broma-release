@@ -10,6 +10,20 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.93 — 2026-12-31
+
+**English**
+
+- **Profiles**: each new profile now reports its own amount of memory and, where your computer's hardware allows it, its own number of CPU threads. Both stay close to your computer's and never change afterwards. To choose them yourself, use **CPU** and **Memory** under **Fingerprint**. Needs browser version v152.0.7977.85-2 or later. The profiles you already have still report your computer's.
+- **Fingerprint**: a profile's canvas no longer changes when a website copies it and reads the copy back, so BrowserScan no longer reports it as tampered with. This includes the profiles you already have, and their canvas fingerprint stays the same. Needs browser version v152.0.7977.85-3: upgrade the profile's browser to get it.
+- **Fingerprint**: the WebGL picture of a new profile is now the one your graphics card really draws, so Pixelscan no longer says that the fingerprint is masked. New profiles on one computer therefore share this picture. The profiles you already have keep theirs. Needs browser version v152.0.7977.85-3 as well.
+
+**Tiếng Việt**
+
+- **Profile**: mỗi profile mới giờ báo dung lượng RAM riêng và, nếu phần cứng máy bạn cho phép, số luồng CPU riêng. Cả hai gần với máy của bạn và giữ nguyên về sau. Muốn tự chọn thì dùng ô **CPU** và **RAM** trong phần **Vân tay**. Cần trình duyệt từ bản v152.0.7977.85-2. Các profile bạn đang có vẫn báo phần cứng của máy.
+- **Vân tay**: canvas của profile không còn bị thay đổi khi trang web chép nó rồi đọc lại bản chép, nên BrowserScan không còn báo canvas đã bị sửa. Các profile bạn đang có cũng được như vậy, và vân tay canvas của chúng giữ nguyên. Cần trình duyệt bản v152.0.7977.85-3: hãy nâng trình duyệt của profile để dùng.
+- **Vân tay**: ảnh WebGL của profile mới giờ đúng là ảnh card đồ họa của bạn vẽ ra, nên Pixelscan không còn báo vân tay bị che giấu. Vì vậy các profile mới trên cùng một máy có ảnh này giống nhau. Các profile bạn đang có giữ nguyên ảnh cũ. Cũng cần trình duyệt bản v152.0.7977.85-3.
+
 ### v1.0.0-beta.92 — 2026-12-30
 
 **English**
