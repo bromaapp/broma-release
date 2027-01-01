@@ -10,6 +10,16 @@ version itself and downloads it from here.
 What each release changes, newest first. Broma shows these notes next to an
 available update, in English or Vietnamese.
 
+### v1.0.0-beta.94 — 2027-01-01
+
+**English**
+
+- **Fingerprint**: each new profile now draws text and emoji on a canvas in its own slightly different way, instead of having the picture changed after it is drawn. What a website reads back is exactly what was drawn. Pictures with only shapes in them look the same in every new profile on one computer. Needs browser version v152.0.7977.85-4 or later when you create the profile. The profiles you already have keep the canvas fingerprint they have now, also after you upgrade their browser.
+
+**Tiếng Việt**
+
+- **Vân tay**: mỗi profile mới giờ tự vẽ chữ và emoji trên canvas hơi khác nhau, thay vì bị sửa ảnh sau khi vẽ. Thứ trang web đọc được đúng là thứ đã vẽ ra. Ảnh chỉ có hình khối thì giống nhau ở mọi profile mới trên cùng một máy. Cần trình duyệt từ bản v152.0.7977.85-4 lúc tạo profile. Các profile bạn đang có giữ nguyên vân tay canvas như hiện tại, kể cả sau khi bạn nâng trình duyệt của chúng.
+
 ### v1.0.0-beta.93 — 2026-12-31
 
 **English**
