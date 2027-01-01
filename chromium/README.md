@@ -18,6 +18,18 @@ are headed the same way.
 What each engine build changes, newest first. Broma shows these notes when
 it offers to upgrade a profile's engine, in English or Vietnamese.
 
+### v152.0.7977.85-4 — 2027-01-01
+
+**English**
+
+- Ready for the next version of Broma, where each new profile draws text and emoji on a canvas in its own slightly different way. What a website reads back is exactly what was drawn.
+- The profiles you already have keep the canvas fingerprint they have now.
+
+**Tiếng Việt**
+
+- Sẵn sàng cho phiên bản Broma kế tiếp: mỗi profile mới tự vẽ chữ và emoji trên canvas hơi khác nhau. Thứ trang web đọc được đúng là thứ đã vẽ ra.
+- Các profile bạn đang có giữ nguyên vân tay canvas như hiện tại.
+
 ### v152.0.7977.85-3 — 2026-12-31
 
 **English**
